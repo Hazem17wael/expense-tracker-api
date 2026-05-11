@@ -29,6 +29,12 @@
 			"firstName": "Sam",
 			"lastName": "Wilson",
 			"email": "sam@example.com"
+		},
+		{
+			"username": "hazem_wael",
+			"firstName": "Hazem",
+			"lastName": "Wael",
+			"email": "hazem@example.com"
 		}
 	]
 }
